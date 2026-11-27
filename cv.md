@@ -1,8 +1,8 @@
 # 고명섭
 
 - Next.js, TypeScript 기반의 프론트엔드 개발자
-- 010-9274-4621
-- nanana3679@gmail.com
+- [redacted phone]
+- redacted@example.invalid
 - https://github.com/nanana3679/
 
 ---
